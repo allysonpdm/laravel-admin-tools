@@ -27,7 +27,7 @@ class LogViewerToolProvider implements ToolProvider
                 'description' => 'View and analyze application logs',
                 'icon' => '📋',
                 'url' => '/log-viewer',
-                'enabled' => class_exists('\Opcodes\LogViewer\LogViewerService'),
+                'enabled' => class_exists('\Opcodes\LogViewer\LogViewerServiceProvider'),
                 'package' => 'opcodesio/log-viewer',
             ]),
         ];
