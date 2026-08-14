@@ -38,6 +38,7 @@ class AdminToolsServiceProvider extends ServiceProvider
     {
         $this->loadRoutes();
         $this->loadViews();
+        $this->publishAssets();
         $this->discoverAndRegisterTools();
         $this->registerCommands();
     }
@@ -91,6 +92,28 @@ class AdminToolsServiceProvider extends ServiceProvider
 
         if (is_dir($viewsPath)) {
             $this->loadViewsFrom($viewsPath, 'admin-tools');
+        }
+    }
+
+    /**
+     * Publica assets do package.
+     *
+     * @return void
+     */
+    private function publishAssets(): void
+    {
+        $configPath = __DIR__ . '/../../config/admin-tools.php';
+        if (file_exists($configPath)) {
+            $this->publishes([
+                $configPath => config_path('admin-tools.php'),
+            ], 'admin-tools-config');
+        }
+
+        $viewsPath = __DIR__ . '/../../resources/views';
+        if (is_dir($viewsPath)) {
+            $this->publishes([
+                $viewsPath => resource_path('views/vendor/admin-tools'),
+            ], 'admin-tools-views');
         }
     }
 
