@@ -36,11 +36,23 @@ class AdminToolsServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        $this->registerMiddleware();
         $this->loadRoutes();
         $this->loadViews();
         $this->publishAssets();
         $this->discoverAndRegisterTools();
         $this->registerCommands();
+    }
+
+    /**
+     * Registra middleware aliases.
+     *
+     * @return void
+     */
+    private function registerMiddleware(): void
+    {
+        $this->app['router']->aliasMiddleware('tools.debug-only', \AdminToolsLibrary\Http\Middleware\DebugOnlyMiddleware::class);
+        $this->app['router']->aliasMiddleware('only-admin', \AdminToolsLibrary\Http\Middleware\OnlyAdminMiddleware::class);
     }
 
     /**
