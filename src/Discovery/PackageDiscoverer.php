@@ -1,9 +1,9 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Discovery;
+namespace AdminToolsLibrary\Discovery;
 
 use Illuminate\Contracts\Foundation\Application;
-use Grupo3RN\AdminToolsLibrary\Contracts\ToolProvider;
+use AdminToolsLibrary\Contracts\ToolProvider;
 use ReflectionClass;
 use FilesystemIterator;
 use RecursiveDirectoryIterator;
@@ -14,7 +14,7 @@ use Illuminate\Support\Facades\Log;
 /**
  * Descobre ferramentas de packages instalados que implementam ToolProvider.
  *
- * @package Grupo3RN\AdminToolsLibrary\Discovery
+ * @package AdminToolsLibrary\Discovery
  */
 class PackageDiscoverer
 {

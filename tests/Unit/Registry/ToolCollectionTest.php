@@ -1,10 +1,10 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Tests\Unit\Registry;
+namespace AdminToolsLibrary\Tests\Unit\Registry;
 
 use PHPUnit\Framework\TestCase;
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolCollection;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\ToolCollection;
 
 class ToolCollectionTest extends TestCase
 {

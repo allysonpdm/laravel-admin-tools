@@ -1,11 +1,11 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Registry;
+namespace AdminToolsLibrary\Registry;
 
 /**
  * Container central para gerenciar ferramentas administrativas.
  *
- * @package Grupo3RN\AdminToolsLibrary\Registry
+ * @package AdminToolsLibrary\Registry
  */
 final class ToolRegistry
 {

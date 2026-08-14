@@ -1,15 +1,15 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Http\Controllers;
+namespace AdminToolsLibrary\Http\Controllers;
 
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 /**
  * Controller que retorna lista de ferramentas em JSON.
  *
- * @package Grupo3RN\AdminToolsLibrary\Http\Controllers
+ * @package AdminToolsLibrary\Http\Controllers
  */
 class ToolsListController
 {

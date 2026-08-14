@@ -21,18 +21,18 @@
     },
     "autoload": {
         "psr-4": {
-            "Grupo3RN\\AdminToolsLibrary\\": "src/"
+            "AdminToolsLibrary\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Grupo3RN\\AdminToolsLibrary\\Tests\\": "tests/"
+            "AdminToolsLibrary\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Grupo3RN\\AdminToolsLibrary\\Providers\\AdminToolsServiceProvider"
+                "AdminToolsLibrary\\Providers\\AdminToolsServiceProvider"
             ]
         }
     }

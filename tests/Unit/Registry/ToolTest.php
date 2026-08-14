@@ -1,10 +1,10 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Tests\Unit\Registry;
+namespace AdminToolsLibrary\Tests\Unit\Registry;
 
 use PHPUnit\Framework\TestCase;
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Exceptions\InvalidToolException;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Exceptions\InvalidToolException;
 
 class ToolTest extends TestCase
 {

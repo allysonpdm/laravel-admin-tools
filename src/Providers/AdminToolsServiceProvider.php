@@ -1,21 +1,21 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Providers;
+namespace AdminToolsLibrary\Providers;
 
 use Illuminate\Support\ServiceProvider;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
-use Grupo3RN\AdminToolsLibrary\Discovery\ConfigDiscoverer;
-use Grupo3RN\AdminToolsLibrary\Discovery\PackageDiscoverer;
-use Grupo3RN\AdminToolsLibrary\Discovery\ManifestDiscoverer;
-use Grupo3RN\AdminToolsLibrary\Console\Commands\DiscoverToolsCommand;
-use Grupo3RN\AdminToolsLibrary\Console\Commands\ListToolsCommand;
+use AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Discovery\ConfigDiscoverer;
+use AdminToolsLibrary\Discovery\PackageDiscoverer;
+use AdminToolsLibrary\Discovery\ManifestDiscoverer;
+use AdminToolsLibrary\Console\Commands\DiscoverToolsCommand;
+use AdminToolsLibrary\Console\Commands\ListToolsCommand;
 use Throwable;
 use Illuminate\Support\Facades\Log;
 
 /**
  * Service provider que registra e auto-descobre ferramentas administrativas.
  *
- * @package Grupo3RN\AdminToolsLibrary\Providers
+ * @package AdminToolsLibrary\Providers
  */
 class AdminToolsServiceProvider extends ServiceProvider
 {

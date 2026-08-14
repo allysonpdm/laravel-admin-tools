@@ -1,0 +1,13 @@
+/vendor/
+/coverage/
+.phpunit.cache
+composer.lock
+.env
+.env.local
+.env.*.local
+.DS_Store
+.idea/
+*.swp
+*.swo
+*~
+.vscode/

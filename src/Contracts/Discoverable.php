@@ -1,11 +1,11 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Contracts;
+namespace AdminToolsLibrary\Contracts;
 
 /**
  * Interface opcional para packages que podem descobrir-se automaticamente.
  *
- * @package Grupo3RN\AdminToolsLibrary\Contracts
+ * @package AdminToolsLibrary\Contracts
  */
 interface Discoverable
 {

@@ -1,13 +1,13 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Registry;
+namespace AdminToolsLibrary\Registry;
 
-use Grupo3RN\AdminToolsLibrary\Exceptions\InvalidToolException;
+use AdminToolsLibrary\Exceptions\InvalidToolException;
 
 /**
  * Value object imutável que representa uma ferramenta administrativa.
  *
- * @package Grupo3RN\AdminToolsLibrary\Registry
+ * @package AdminToolsLibrary\Registry
  */
 final class Tool
 {

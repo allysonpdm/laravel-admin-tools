@@ -1,6 +1,6 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Discovery;
+namespace AdminToolsLibrary\Discovery;
 
 use Illuminate\Contracts\Foundation\Application;
 use Throwable;
@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\Log;
 /**
  * Descobre ferramentas via cache (produção).
  *
- * @package Grupo3RN\AdminToolsLibrary\Discovery
+ * @package AdminToolsLibrary\Discovery
  */
 class ManifestDiscoverer
 {

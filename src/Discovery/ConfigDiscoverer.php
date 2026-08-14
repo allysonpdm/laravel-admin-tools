@@ -1,17 +1,17 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Discovery;
+namespace AdminToolsLibrary\Discovery;
 
 use Illuminate\Contracts\Foundation\Application;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolCollection;
-use Grupo3RN\AdminToolsLibrary\Contracts\ToolProvider;
+use AdminToolsLibrary\Registry\ToolCollection;
+use AdminToolsLibrary\Contracts\ToolProvider;
 use Throwable;
 use Illuminate\Support\Facades\Log;
 
 /**
  * Descobre ferramentas definidas em config/admin-tools.php.
  *
- * @package Grupo3RN\AdminToolsLibrary\Discovery
+ * @package AdminToolsLibrary\Discovery
  */
 class ConfigDiscoverer
 {

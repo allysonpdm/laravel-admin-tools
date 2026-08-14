@@ -1,8 +1,8 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use Grupo3RN\AdminToolsLibrary\Http\Controllers\ToolsViewController;
-use Grupo3RN\AdminToolsLibrary\Http\Controllers\ToolsListController;
+use AdminToolsLibrary\Http\Controllers\ToolsViewController;
+use AdminToolsLibrary\Http\Controllers\ToolsListController;
 
 Route::prefix('tools')
     ->middleware(['web', 'tools.debug-only', 'auth', 'only-admin'])

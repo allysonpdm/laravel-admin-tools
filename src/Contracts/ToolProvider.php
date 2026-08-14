@@ -1,14 +1,14 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Contracts;
+namespace AdminToolsLibrary\Contracts;
 
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 /**
  * Interface que packages implementam para registrar ferramentas.
  *
- * @package Grupo3RN\AdminToolsLibrary\Contracts
+ * @package AdminToolsLibrary\Contracts
  */
 interface ToolProvider
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Exceptions;
+namespace AdminToolsLibrary\Exceptions;
 
 use Exception;
 

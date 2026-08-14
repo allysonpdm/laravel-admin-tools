@@ -1,12 +1,12 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Console\Commands;
+namespace AdminToolsLibrary\Console\Commands;
 
 use Illuminate\Console\Command;
-use Grupo3RN\AdminToolsLibrary\Discovery\ManifestDiscoverer;
-use Grupo3RN\AdminToolsLibrary\Discovery\ConfigDiscoverer;
-use Grupo3RN\AdminToolsLibrary\Discovery\PackageDiscoverer;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Discovery\ManifestDiscoverer;
+use AdminToolsLibrary\Discovery\ConfigDiscoverer;
+use AdminToolsLibrary\Discovery\PackageDiscoverer;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 /**
  * Comando Artisan para descobrir e listar ferramentas.

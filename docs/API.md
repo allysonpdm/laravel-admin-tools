@@ -8,14 +8,14 @@ Documentação completa de classes, interfaces e métodos públicos.
 
 ### Tool
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Registry`
+**Namespace**: `AdminToolsLibrary\Registry`
 
 Value object que representa uma ferramenta administrativa.
 
 #### Creation
 
 ```php
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\Tool;
 
 // Factory method (recomendado)
 $tool = Tool::make([
@@ -82,14 +82,14 @@ $array = $tool->toArray();
 
 ### ToolRegistry
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Registry`
+**Namespace**: `AdminToolsLibrary\Registry`
 
 Container central para gerenciar ferramentas.
 
 #### Get Instance
 
 ```php
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 // Via container (recomendado)
 $registry = app(ToolRegistry::class);
@@ -162,7 +162,7 @@ $registry->enableAutoDiscovery();
 
 ### ToolCollection
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Registry`
+**Namespace**: `AdminToolsLibrary\Registry`
 
 Collection de Tools com métodos de filtro especializados.
 
@@ -171,7 +171,7 @@ Herda de `Illuminate\Support\Collection`.
 #### Creation
 
 ```php
-use Grupo3RN\AdminToolsLibrary\Registry\ToolCollection;
+use AdminToolsLibrary\Registry\ToolCollection;
 
 // Normalmente criada via ToolRegistry::all()
 $collection = $registry->all();
@@ -227,17 +227,17 @@ $array = $collection->all();
 
 ### ToolProvider
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Contracts`
+**Namespace**: `AdminToolsLibrary\Contracts`
 
 Interface que packages implementam para registrar ferramentas.
 
 ```php
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Contracts;
+namespace AdminToolsLibrary\Contracts;
 
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 interface ToolProvider
 {
@@ -265,9 +265,9 @@ interface ToolProvider
 
 namespace App\Providers;
 
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Contracts\ToolProvider;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Contracts\ToolProvider;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 class MyToolProvider implements ToolProvider
 {
@@ -298,14 +298,14 @@ class MyToolProvider implements ToolProvider
 
 ### Discoverable
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Contracts`
+**Namespace**: `AdminToolsLibrary\Contracts`
 
 Interface opcional para packages que podem descobrir-se automaticamente.
 
 ```php
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Contracts;
+namespace AdminToolsLibrary\Contracts;
 
 interface Discoverable
 {
@@ -324,12 +324,12 @@ interface Discoverable
 
 ### ConfigDiscoverer
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Discovery`
+**Namespace**: `AdminToolsLibrary\Discovery`
 
 Descobre ferramentas de `config/admin-tools.php`.
 
 ```php
-use Grupo3RN\AdminToolsLibrary\Discovery\ConfigDiscoverer;
+use AdminToolsLibrary\Discovery\ConfigDiscoverer;
 
 $discoverer = app(ConfigDiscoverer::class);
 
@@ -350,12 +350,12 @@ $collection = $discoverer->discover();  // ToolCollection
 
 ### PackageDiscoverer
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Discovery`
+**Namespace**: `AdminToolsLibrary\Discovery`
 
 Descobre ferramentas de packages instalados que implementam `ToolProvider`.
 
 ```php
-use Grupo3RN\AdminToolsLibrary\Discovery\PackageDiscoverer;
+use AdminToolsLibrary\Discovery\PackageDiscoverer;
 
 $discoverer = app(PackageDiscoverer::class);
 
@@ -380,12 +380,12 @@ foreach ($providers as $provider) {
 
 ### ManifestDiscoverer
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Discovery`
+**Namespace**: `AdminToolsLibrary\Discovery`
 
 Descobre ferramentas via cache (produção).
 
 ```php
-use Grupo3RN\AdminToolsLibrary\Discovery\ManifestDiscoverer;
+use AdminToolsLibrary\Discovery\ManifestDiscoverer;
 
 $discoverer = app(ManifestDiscoverer::class);
 
@@ -408,7 +408,7 @@ $discoverer->rebuildManifest();
 
 ### AdminToolsServiceProvider
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Providers`
+**Namespace**: `AdminToolsLibrary\Providers`
 
 Service provider que registra tudo automaticamente.
 
@@ -417,7 +417,7 @@ Service provider que registra tudo automaticamente.
 "extra": {
     "laravel": {
         "providers": [
-            "Grupo3RN\\AdminToolsLibrary\\Providers\\AdminToolsServiceProvider"
+            "AdminToolsLibrary\\Providers\\AdminToolsServiceProvider"
         ]
     }
 }
@@ -450,7 +450,7 @@ public function boot(): void
 
 ### ToolsViewController
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Http\Controllers`
+**Namespace**: `AdminToolsLibrary\Http\Controllers`
 
 Retorna a view principal com ferramentas.
 
@@ -491,7 +491,7 @@ GET /tools
 
 ### ToolsListController
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Http\Controllers`
+**Namespace**: `AdminToolsLibrary\Http\Controllers`
 
 Retorna lista de ferramentas em JSON (API).
 
@@ -550,7 +550,7 @@ GET /api/v1/tools/list
 
 ### DiscoverToolsCommand
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Console\Commands`
+**Namespace**: `AdminToolsLibrary\Console\Commands`
 
 Lista ferramentas descobertas.
 
@@ -584,7 +584,7 @@ Found 3 tools
 
 ### ListToolsCommand
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Console\Commands`
+**Namespace**: `AdminToolsLibrary\Console\Commands`
 
 Lista ferramentas registradas (tabular).
 
@@ -652,7 +652,7 @@ return [
 
 ### ToolNotFoundException
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Exceptions`
+**Namespace**: `AdminToolsLibrary\Exceptions`
 
 Lançada quando uma ferramenta não é encontrada.
 
@@ -671,7 +671,7 @@ try {
 
 ### InvalidToolException
 
-**Namespace**: `Grupo3RN\AdminToolsLibrary\Exceptions`
+**Namespace**: `AdminToolsLibrary\Exceptions`
 
 Lançada quando dados da ferramenta são inválidos.
 
@@ -807,8 +807,8 @@ APP_DEBUG=true
 
 ```php
 // No seu teste
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\Tool;
 
 public function test_something()
 {

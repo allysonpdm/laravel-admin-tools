@@ -82,7 +82,7 @@ Generating autoload files
 
 **O que Composer faz:**
 1. ✅ Lê `../laravel-admin-tools/composer.json`
-2. ✅ Encontra `Grupo3RN\AdminToolsLibrary` namespace
+2. ✅ Encontra `AdminToolsLibrary` namespace
 3. ✅ Cria **symlink** em `src/vendor/grupo3rn/admin-tools-library/` → `../../laravel-admin-tools/`
 4. ✅ Auto-registra `AdminToolsServiceProvider` (via `extra.laravel.providers`)
 5. ✅ Executa `composer dump-autoload`
@@ -104,7 +104,7 @@ php artisan provider:list | grep AdminToolsLibrary
 Copiar configuração e views para seu projeto (editáveis):
 
 ```bash
-php artisan vendor:publish --provider="Grupo3RN\AdminToolsLibrary\Providers\AdminToolsServiceProvider"
+php artisan vendor:publish --provider="AdminToolsLibrary\Providers\AdminToolsServiceProvider"
 ```
 
 **Publica**:
@@ -136,9 +136,9 @@ Criar `src/app/Providers/AdminToolsBootstrapProvider.php`:
 
 namespace App\Providers;
 
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Contracts\ToolProvider;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Contracts\ToolProvider;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 class AdminToolsBootstrapProvider implements ToolProvider
 {

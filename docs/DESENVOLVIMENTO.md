@@ -155,10 +155,10 @@ tests/
 ```php
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Tests\Unit\Registry;
+namespace AdminToolsLibrary\Tests\Unit\Registry;
 
 use PHPUnit\Framework\TestCase;
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\Tool;
 
 class ToolTest extends TestCase
 {
@@ -192,12 +192,12 @@ class ToolTest extends TestCase
 ```php
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Tests\Feature;
+namespace AdminToolsLibrary\Tests\Feature;
 
 use Orchestra\Testbench\TestCase;
-use Grupo3RN\AdminToolsLibrary\Providers\AdminToolsServiceProvider;
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Providers\AdminToolsServiceProvider;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 class ToolsViewTest extends TestCase
 {
@@ -294,10 +294,10 @@ Use imports de namespace:
 ```php
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Registry;
+namespace AdminToolsLibrary\Registry;
 
 use Illuminate\Support\Collection;
-use Grupo3RN\AdminToolsLibrary\Contracts\ToolProvider;
+use AdminToolsLibrary\Contracts\ToolProvider;
 
 class ToolRegistry { }
 ```

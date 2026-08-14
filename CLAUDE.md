@@ -26,11 +26,11 @@ Package Laravel reutilizável que fornece um painel administrativo com ferrament
 
 ```php
 // Namespace
-namespace Grupo3RN\AdminToolsLibrary\Registry;
+namespace AdminToolsLibrary\Registry;
 
 // Imports
 use Illuminate\Support\Collection;
-use Grupo3RN\AdminToolsLibrary\Contracts\ToolProvider;
+use AdminToolsLibrary\Contracts\ToolProvider;
 
 // Class
 final class ToolRegistry { }
@@ -114,10 +114,10 @@ tests/Feature/ToolsViewTest.php
 ```php
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Tests\Unit\Registry;
+namespace AdminToolsLibrary\Tests\Unit\Registry;
 
 use PHPUnit\Framework\TestCase;
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\Tool;
 
 class ToolTest extends TestCase
 {
@@ -134,10 +134,10 @@ class ToolTest extends TestCase
 ```php
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Tests\Feature;
+namespace AdminToolsLibrary\Tests\Feature;
 
 use Orchestra\Testbench\TestCase;
-use Grupo3RN\AdminToolsLibrary\Providers\AdminToolsServiceProvider;
+use AdminToolsLibrary\Providers\AdminToolsServiceProvider;
 
 class ToolsViewTest extends TestCase
 {

@@ -1,10 +1,10 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Tests\Unit\Registry;
+namespace AdminToolsLibrary\Tests\Unit\Registry;
 
 use PHPUnit\Framework\TestCase;
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 class ToolRegistryTest extends TestCase
 {
@@ -57,7 +57,7 @@ class ToolRegistryTest extends TestCase
         $all = $this->registry->all();
 
         $this->assertCount(2, $all);
-        $this->assertInstanceOf(\Grupo3RN\AdminToolsLibrary\Registry\ToolCollection::class, $all);
+        $this->assertInstanceOf(\AdminToolsLibrary\Registry\ToolCollection::class, $all);
     }
 
     public function test_get_nonexistent_tool_returns_null(): void

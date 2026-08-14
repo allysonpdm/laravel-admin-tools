@@ -155,9 +155,9 @@ public function tools(): array
 
 namespace App\Providers;
 
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
-use Grupo3RN\AdminToolsLibrary\Contracts\ToolProvider;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Contracts\ToolProvider;
+use AdminToolsLibrary\Registry\ToolRegistry;
 use Illuminate\Support\Facades\Log;
 use Throwable;
 
@@ -337,7 +337,7 @@ Se quer reutilizar em múltiplos providers:
 
 namespace App\Services;
 
-use Grupo3RN\AdminToolsLibrary\Registry\Tool;
+use AdminToolsLibrary\Registry\Tool;
 
 class ToolValidator
 {

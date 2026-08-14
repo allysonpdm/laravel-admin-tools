@@ -1,13 +1,13 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Registry;
+namespace AdminToolsLibrary\Registry;
 
 use Illuminate\Support\Collection;
 
 /**
  * Collection especializada para gerenciar ferramentas.
  *
- * @package Grupo3RN\AdminToolsLibrary\Registry
+ * @package AdminToolsLibrary\Registry
  */
 class ToolCollection extends Collection
 {

@@ -1,9 +1,9 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Console\Commands;
+namespace AdminToolsLibrary\Console\Commands;
 
 use Illuminate\Console\Command;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 /**
  * Comando Artisan para listar ferramentas registradas.

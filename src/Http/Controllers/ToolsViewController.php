@@ -1,14 +1,14 @@
 <?php
 
-namespace Grupo3RN\AdminToolsLibrary\Http\Controllers;
+namespace AdminToolsLibrary\Http\Controllers;
 
 use Illuminate\View\View;
-use Grupo3RN\AdminToolsLibrary\Registry\ToolRegistry;
+use AdminToolsLibrary\Registry\ToolRegistry;
 
 /**
  * Controller que renderiza a view com ferramentas administrativas.
  *
- * @package Grupo3RN\AdminToolsLibrary\Http\Controllers
+ * @package AdminToolsLibrary\Http\Controllers
  */
 class ToolsViewController
 {
