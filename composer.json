@@ -1,5 +1,5 @@
 {
-    "name": "grupo3rn/admin-tools-library",
+    "name": "allyson/admin-tools-library",
     "description": "Reusable Laravel package for admin tools dashboard with auto-discovery",
     "type": "library",
     "license": "MIT",
